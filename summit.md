@@ -204,6 +204,7 @@ the image).
 1. Jonas Lind, AI Sweden
 1. Risto Luukkonen, AMD Silo AI
 1. Marthe Midtgaard, National Library of Norway
+1. Vladislav Mikhailov, University of Oslo
 1. Sjur Moshagen, UiT The Arctic University of Norway
 1. Per Møldrup-Dalum, Aarhus University
 1. Joakim Nivre, Uppsala University
