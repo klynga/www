@@ -63,7 +63,7 @@ committee directly (see below) for specific inquiries.
 |     11:40 |   12:10 | Country Presentation: Finland (Sampo Pyysalo)          |
 |     12:10 |   12:30 | Discussion                                            |
 |     12:30 |   13:30 | **Lunch (On-Site)**                                   |
-|     13:30 |   14:00 | Country Presentation: [Iceland](https://klynga.github.io/summit/26/iceland.pdf) & [Faroe Islands](https://klynga.github.io/summit/26/faroes.pdf) (Hafsteinn Einarsson & Uni Johannesen, Barbara Scalvini)|
+|     13:30 |   14:00 | Country Presentations: [Iceland](https://klynga.github.io/summit/26/iceland.pdf) & [Faroe Islands](https://klynga.github.io/summit/26/faroes.pdf) (Hafsteinn Einarsson & Uni Johannesen, Barbara Scalvini)|
 |     14:00 |   14:30 | Country Presentation: [Norway](https://klynga.github.io/summit/26/norway.pdf) (Stephan Oepen, Yngvil Beyer) |
 |     14:30 |   15:00 | Language Presentations: [Sámi](https://klynga.github.io/summit/26/sámi.pdf) (Børre Gaup) |
 |     15:00 |   15:30 | **Coffee Break**                                      |
