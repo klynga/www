@@ -96,13 +96,13 @@ summaries from each breakout group and time to discuss and plan follow-u
 activity.
 
 A preliminary list of breakout discussion topics has been distilled from
-the inputs by prospective participants (via the pre-registration form;
-please see above):
+the inputs by prospective participants (meeting rooms Java through Python
+are on the second floor of _Ole Johan Dahls hus_, just one level up):
 
-+ Pan–Nordic-Baltic (Continual) Pre-Training (Convener: Stephan Oepen)
-+ Data and Techniques for Nordic–Baltic Post-Training (Convener: Jussi Karlgren)
-+ Evaluation Methodology and Benchmark Creation (Convener: Maria Barrett)
-+ Practical & Legal Considerations in Data Sharing (Convener: Yngvil Beyer)
++ Java (OJD-2423): Pan–Nordic-Baltic (Continual) Pre-Training (Convener: Stephan Oepen)
++ Postscript (OJD-2458): Data and Techniques for Nordic–Baltic Post-Training (Convener: Jussi Karlgren)
++ Prolog (OJD-2465): Evaluation Methodology and Benchmark Creation (Convener: Maria Barrett)
++ Python (OJD-2269): Practical & Legal Considerations in Data Sharing (Convener: Yngvil Beyer)
 
 ## <a id="background">Background “One-Pagers”</a>
 
