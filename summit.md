@@ -25,7 +25,7 @@ The summit has a technical focus with time and intensity for hands-on knowledge
 exchange and joint planning of increased collaboration among Nordic–Baltic LLM
 practitioners.
 Participants will enjoy a joint dinner at the
-[National Lirary of Norway](https://www.nb.no/en/).
+[National Library of Norway](https://www.nb.no/en/).
 Please confirm participation in the dinner (and maybe personal food constraints)
 via a short [on-line form](https://nettskjema.no/a/677882) no later than
 **Wednesday, November 25, 10:00 CET**.
