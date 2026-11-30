@@ -59,7 +59,7 @@ committee directly (see below) for specific inquiries.
 |     10:00 |   10:30 | **Morning Coffee**                                    |
 |     10:30 |   10:40 | Welcome, Introductions (Stephan Oepen, Jussi Karlgren) |
 |     10:40 |   11:10 | Country Presentation: [Denmark](https://klynga.github.io/summit/26/denmark.pdf) (Kenneth Enevoldsen, Torben Blach, Peter Schneider-Kamp, Rasmus Larsen) |
-|     11:10 |   11:40 | Country Presentations: Estonia & [Latvia](https://klynga.github.io/summit/26/latvia.pdf) (Mark Fišel & Guntis Barzdins) |
+|     11:10 |   11:40 | Country Presentations: [Estonia](https://klynga.github.io/summit/26/estonia.pdf) & [Latvia](https://klynga.github.io/summit/26/latvia.pdf) (Mark Fišel & Guntis Barzdins) |
 |     11:40 |   12:10 | Country Presentation: Finland (Sampo Pyysalo)          |
 |     12:10 |   12:30 | Discussion                                            |
 |     12:30 |   13:30 | **Lunch (On-Site)**                                   |
