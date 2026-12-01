@@ -57,7 +57,7 @@ committee directly (see below) for specific inquiries.
 | **Start** | **End** | **Topic**                                             |
 |:---------:|:-------:|:------------------------------------------------------|
 |     10:00 |   10:30 | **Morning Coffee**                                    |
-|     10:30 |   10:40 | [Welcome, Introductions](https://klynga.github.io/summit/26/slides/welcome.pdf] (Stephan Oepen, Jussi Karlgren) |
+|     10:30 |   10:40 | [Welcome, Introductions](https://klynga.github.io/summit/26/slides/welcome.pdf) (Stephan Oepen, Jussi Karlgren) |
 |     10:40 |   11:10 | Country Presentation: [Denmark](https://klynga.github.io/summit/26/summary/denmark.pdf) (Kenneth Enevoldsen, Peter Schneider-Kamp, Rasmus Larsen) |
 |     11:10 |   11:40 | Country Presentations: [Estonia](https://klynga.github.io/summit/26/summary/estonia.pdf) & [Latvia](https://klynga.github.io/summit/26/latvia.pdf) (Mark Fišel & Guntis Barzdins) |
 |     11:40 |   12:10 | Country Presentation: [Finland](https://klynga.github.io/summit/26/summary/finland.pdf) (Sampo Pyysalo) |
