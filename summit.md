@@ -13,6 +13,23 @@ permalink: /summit/
   <p><emph>Ole-Johan Dahls hus</emph>, Department of Informatics, University of Oslo</p>
 </div>
 
+## <a id="coordination">Communication & Follow-Up</a>
+
+Several thematic working groups on Nordic–Baltic coordination and development activities are
+forming in the wake of the summit.
+A [public instance of the Mattermost collaboration platform](https://tinyurl.com/openeurollm-community)
+has been established for community formation; please
+[self-register](https://tinyurl.com/openeurollm-community) and look for the _Nordic–Baltic_ channels.
+Additionally, please sign up to the newly created mailing list
+[`nordic-baltic-llm-builders@ifi.uio.no`](https://sympa.uio.no/ifi.uio.no/subscribe/nordic-baltic-llm-builders?previous_action=info)
+
+There will be a follow-up summit in late May 2026, hosted in connection with the
+[26th Nordic Conference on Computational Linguistics (NoDaLiDa)]([https://cst.ku.dk/english/calendar/the-26th-nodalida-conference/](https://eventsignup.ku.dk/nodalida-27)).
+Please sign up for the Mattermost and mailing list channels to stay tuned
+regarding follow-up activities and the next summit.
+
+## <a id="background">Background/a>
+
 On November 30 & December 1, 2026, _Språkmodellklynge Norge_ (the Norwegian
 Language Modeling Cluster, or _Klynga_) welcomes LLM researchers and developers
 from the Nordic–Baltic region to Oslo.
