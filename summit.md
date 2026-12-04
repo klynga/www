@@ -10,7 +10,7 @@ permalink: /summit/
 
 <div align="center">
   <img src="/images/261130.jpg" alt="group picture" width="100%">
-  <p><emph>Group picture with summit participants, November 30, 2026</p>
+  <p><emph>Group picture with summit participants, November 30, 2026 (Gry Luke Muggerud, University of Oslo)</p>
 </div>
 
 ## <a id="coordination">Follow-Up</a>
