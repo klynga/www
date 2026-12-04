@@ -13,7 +13,7 @@ permalink: /summit/
   <p><emph>Ole-Johan Dahls hus</emph>, Department of Informatics, University of Oslo</p>
 </div>
 
-## <a id="coordination">Communication & Follow-Up</a>
+## <a id="coordination">Follow-Up</a>
 
 Several thematic working groups on Nordic–Baltic coordination and development activities are
 forming in the wake of the summit.
