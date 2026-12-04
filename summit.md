@@ -9,8 +9,8 @@ permalink: /summit/
 </div>
 
 <div align="center">
-  <img src="/images/ojd.jpg" alt="Ole-Johan Dahls hus" width="100%">
-  <p><emph>Ole-Johan Dahls hus</emph>, Department of Informatics, University of Oslo</p>
+  <img src="/images/261130.jpg" alt="group picture" width="100%">
+  <p><emph>Group picture with summit participants, November 30, 2026</p>
 </div>
 
 ## <a id="coordination">Follow-Up</a>
@@ -160,8 +160,9 @@ region.
 
 Please feel free to contact the programme committee collectively at [llm-summit@ifi.uio.no](mailto:llm-summit@ifi.uio.no), or reach out directly to the summit co-chairs, Jussi Karlgren and Stephan Oepen.
 
-<div align="center" style="margin-bottom: 3ex;">
-  <img src="/images/oslo.png" alt="Winter in Oslo" width="100%">
+<div align="center">
+  <img src="/images/ojd.jpg" alt="Ole-Johan Dahls hus" width="100%">
+  <p><emph>Ole-Johan Dahls hus</emph>, Department of Informatics, University of Oslo</p>
 </div>
 
 ## <a id="logistics">Summit Logistics</a>
