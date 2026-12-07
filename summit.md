@@ -13,7 +13,7 @@ permalink: /summit/
   <p><emph>Group picture with summit participants, November 30, 2026 (Gry Luke Muggerud, University of Oslo)</emph></p>
 </div>
 
-## <a id="coordination">Follow-Up</a>
+## <a id="follow-up">Follow-Up</a>
 
 Several thematic working groups on Nordic–Baltic coordination and development activities are
 forming in the wake of the summit.
