@@ -4,12 +4,48 @@ title: Seminar
 permalink: /seminar/
 ---
 
-<div align="center" class="page-heading">
-  <strong>On-Line Public Seminar Series</strong>
+<div align="center" style="margin-bottom: 10px;">
+  <a href="https://ai.nb.no/" target="_blank">
+    <img src="/images/nb.png" alt="Nasjonalbiblioteket" height="45"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.ntnu.edu/norwai" target="_blank">
+    <img src="/images/ntnu.png" alt="Noregs teknisk-naturvitskaplege universitet" height="40"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.mn.uio.no/ifi/english/research/groups/ltg/" target="_blank">
+    <img src="/images/uio.png" alt="Universitetet i Oslo" height="50">
+  </a>
+</div>
+<div align="center" style="margin-bottom: 10px;">
+  <a href="https://www.sigma2.no/" target="_blank">
+    <img src="/images/sigma2.png" alt="Sigma2 AS" height="40">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://sprakradet.no/" target="_blank">
+    <img src="/images/lcn.png" alt="Språkrådet" height="40">
+  </a>
+</div>
+<div align="center" style="margin-bottom: 40px;">
+  <a href="https://nr.no/" target="_blank">
+    <img src="/images/nr.jpg" alt="Norsk Regnesentral" height="70">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://simula.no/" target="_blank">
+    <img src="/images/simula.png" alt="Simula Research Laboratory" height="40">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.uib.no/det-samfunnsvitenskapelige-fakultet/institutt-for-informasjons-og-medievitenskap" target="_blank">
+    <img src="/images/uib.png" alt="Universitetet i Bergen" height="50">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.uis.no/en/research/stavanger-ai-lab/information-technology/information-access-and-artificial-intelligence-iai" target="_blank">
+    <img src="/images/uis.jpg" alt="Universitetet i Stavanger" height="50">
+  </a>
 </div>
 
-<div align="center" style="margin-top: 10px; margin-bottom: 20px;">
-  <img src="/images/webinar.png" alt="on-line seminar" width="100%">
+<div align="center" class="page-heading" style="margin-bottom: 20px;">
+  <strong>On-Line Public Seminar Series</strong>
 </div>
 
 ## <a id="background">Background</a>
