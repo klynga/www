@@ -33,7 +33,12 @@ from _Språkmodellklynge Norge_ and
 [**OpenEuroLLM: Fully Open European Language Models**](https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09)  
 [**– With Some But Limited Capabilities for Norwegian and Sámi**](https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09)
 
-[`https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09`](https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09)
+([Andrey Kutuzov](https://www.mn.uio.no/ifi/english/people/aca/andreku/index.html),
+[Stephan Oepen](https://www.mn.uio.no/ifi/english/people/aca/oe/index.html),
+[David Samuel](https://www.mn.uio.no/ifi/english/people/aca/davisamu/index.html))
+
+
+[Zoom: `https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09`](https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09)
 
 The European flagship initiative [OpenEuroLLM](https://www.openeurollm.eu/)
 develops a family of fully open large language models (LLMs).
