@@ -16,8 +16,8 @@ permalink: /seminar/
 
 Starting in late 2026, _Språkmodellklynge Norge_ launches an on-line seminar
 series, which will be offered about every month or two.
-The seminar is open to all interested parties (in Norway or beyond) and
-typically has a technical focus.
+The seminar is open to all interested parties (from across Norway and beyond)
+and typically has a technical, research-oriented focus.
 Its primary goal is to facilitate knowledge exchange among researchers on
 or developers of large language models.
 Each seminar lasts for one full hour, including time for
@@ -55,7 +55,7 @@ training from scratch dense models of 9B and 32B parameters,
 as well as a hybrid architecture of 160B parameters.
 The first OpenEuroLLM production model,
 [Prelude 🎶 9B base](https://huggingface.co/spaces/openeurollm/oellm_progress)
-was release in early December 2026.
+was released in early December 2026.
 We will present evaluation results for common benchmarks translated across
 languages and a deep-dive into Norwegian representation in the training data,
 plus evaluation results from the natively constructed
