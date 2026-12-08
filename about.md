@@ -50,8 +50,27 @@ norske LLM-landskapet i dag, samt seks
 [kunnskapspolitiske anbefalinger](https://språkmodellklynge.no).
 Under <img src="/images/arendal.png" alt="Arendalsuke, 13. august 2026" width="16px"/> Arendalsuka
 2026 holdt Klynga et arrangement med tema
-<a href="https://www.arendalsuka.no/program/sprakmodeller-og-digital-suverenitet-hva-er-norges-strategi" target="_blank"><emph>Språkmodeller og digital suverenitet: hva er Norges strategi?</emph></a>, med blant annet
+<a href="https://www.arendalsuka.no/program/sprakmodeller-og-digital-suverenitet-hva-er-norges-strategi" target="_blank"><emph>Språkmodeller og digital suverenitet: hva er Norges strategi?</emph></a> – med blant annet
 forsknings- og høyere utdanningsministeren, direktøren i KI Norge og nasjonalbibliotekaren som debattanter.
+
+Mot slutten av 2026 går Klynga mot utvidet samarbeid og dypere koordinering. 
+<a href="https://nr.no/" target="_blank">Norsk Regnesentral</a>,
+<a href="https://simula.no/" target="_blank">Simula</a>,
+<a href="https://www.uib.no/det-samfunnsvitenskapelige-fakultet/institutt-for-informasjons-og-medievitenskap" target="_blank">Universitetet i Bergen</a> og
+<a href="https://www.uis.no/en/research/stavanger-ai-lab/information-technology/information-access-and-artificial-intelligence-iai" target="_blank">Universitetet i Stavanger</a>
+tiltrer som nye forskningspartnere og det dannes tematiske arbeidsgrupper på
+blant annet evaluering av norske og samiske språkmodeller og felles data- og
+forskningsinfrastruktur.
+Med støtte fra
+<a href="https://www.newnordics.ai/" target="_blank">_New Nordics AI_</a>
+holder Klynga en fysisk samling med rundt 60 deltakere fra Danmark,
+Estland, Færøyene, Finland, Island, Latvia, Norge og Sverige,
+inkludert representanter fra ulike samiske miljøer.
+
+<div align="center">
+  <img src="/images/261130.jpg" alt="group picture" width="100%">
+  <p>30. november & 1. desember 2026: Klynga er vert til <a href="https://www.språkmodellklynge.no/summit/" target="_blank">Nordic–Baltic (Open) LLM Builders Summit</a>.</p>
+</div>
 
 <div align="center">
   <img src="/images/260813.png" alt="Klyngas presentasjon under Arendalsuke" width="100%">
