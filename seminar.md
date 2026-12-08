@@ -15,12 +15,12 @@ permalink: /seminar/
 ## <a id="background">Background</a>
 
 Starting in late 2026, _Språkmodellklynge Norge_ launches an on-line seminar
-series, which will be offered roughly every month or two.
-The seminar is open to all interested parties (in Norway or beyond) and will
-typically have a technical focus.
+series, which will be offered about every month or two.
+The seminar is open to all interested parties (in Norway or beyond) and
+typically has a technical focus.
 Its primary goal is to facilitate knowledge exchange among researchers on
 or developers of large language models.
-Each seminar will typically last for one full hour, including time for
+Each seminar lasts for one full hour, including time for
 questions and discussion.
 
 To receive updates regarding the seminar series, please
