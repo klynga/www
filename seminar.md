@@ -18,11 +18,10 @@ Starting in late 2026, _Språkmodellklynge Norge_ launches an on-line seminar
 series, which will be offered about every month or two.
 The seminar is open to all interested parties (from across Norway and beyond)
 and typically has a technical, research-oriented focus.
-Its primary goal is to facilitate knowledge exchange among researchers on
-or developers of large language models.
+Its primary goal is to facilitate knowledge exchange among researchers and
+developers of large language models.
 Each seminar lasts for one full hour, including time for
 questions and discussion.
-
 To receive updates regarding the seminar series, please
 [sign up for news](https://nettskjema.no/a/klynga)
 from _Språkmodellklynge Norge_ and
