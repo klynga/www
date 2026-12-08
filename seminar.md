@@ -32,7 +32,7 @@ from _Språkmodellklynge Norge_ and
 [**OpenEuroLLM: Fully Open European Language Models**](https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09)  
 [**– With Some But Limited Capabilities for Norwegian and Sámi**](https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09)
 
-([Andrey Kutuzov](https://www.mn.uio.no/ifi/english/people/aca/andreku/index.html),
+(Andrey Kutuzov](https://www.mn.uio.no/ifi/english/people/aca/andreku/index.html),
 [Stephan Oepen](https://www.mn.uio.no/ifi/english/people/aca/oe/index.html),
 [David Samuel](https://www.mn.uio.no/ifi/english/people/aca/davisamu/index.html))
 
@@ -53,7 +53,7 @@ report in technical detail on three production runs in 2026:
 training from scratch dense models of 9B and 32B parameters,
 as well as a hybrid architecture of 160B parameters.
 The first OpenEuroLLM production model,
-[Prelude 🎶 9B base](https://huggingface.co/spaces/openeurollm/oellm_progress)
+[Prelude 🎶 9B base](https://openeurollm.eu/prelude)
 was released in early December 2026.
 We will present evaluation results for common benchmarks translated across
 languages and a deep-dive into Norwegian representation in the training data,
