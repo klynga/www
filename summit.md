@@ -83,7 +83,7 @@ committee directly (see below) for specific inquiries.
 |     12:30 |   13:30 | **Lunch (On-Site)**                                   |
 |     13:30 |   14:00 | Country Presentations: [Iceland](https://klynga.github.io/summit/26/summary/iceland.pdf) [[slides](https://klynga.github.io/summit/26/slides/iceland.pdf)] & [Faroe Islands](https://klynga.github.io/summit/26/summary/faroes.pdf) [[slides](https://klynga.github.io/summit/26/slides/faroes.pdf)] (Hafsteinn Einarsson & Uni Johannesen, Barbara Scalvini)|
 |     14:00 |   14:30 | Country Presentation: [Norway](https://klynga.github.io/summit/26/summary/norway.pdf) [[slides](https://klynga.github.io/summit/26/slides/norway.pdf)] (Stephan Oepen, Yngvil Beyer) |
-|     14:30 |   15:00 | Language Presentations: [Sámi](https://klynga.github.io/summit/26/summary/sámi.pdf) (Børre Gaup) |
+|     14:30 |   15:00 | Language Presentations: [Sámi](https://klynga.github.io/summit/26/summary/sámi.pdf) [[slides](https://klynga.github.io/summit/26/slides/sámi.pdf)] (Børre Gaup) |
 |     15:00 |   15:30 | **Coffee Break**                                      |
 |     15:30 |   16:30 | Discussion                                            |
 |     16:30 |   17:00 | Country Presentation: [Sweden](https://klynga.github.io/summit/26/summary/sweden.pdf) [[slides](https://klynga.github.io/summit/26/slides/sweden.pdf)] (Marco Kuhlmann)         |
