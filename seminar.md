@@ -63,17 +63,49 @@ To receive updates regarding the seminar series, please
 from _Språkmodellklynge Norge_ and
 [follow us on LinkedIn](https://www.linkedin.com/company/klynga).
 
+### <a id="2701">Friday, Januar 22, 2027: 11:00–12:00</a>
+
+**The Borealis Family of Language Models for Norwegian and Sámi**
+
+([Vegard Skogstad](https://www.nb.no/ansatte/vegard-skogstad/),
+ [Marthe Midtgaard](https://www.nb.no/ansatte/marthe-loken-midtgaard/),
+ [Javier de la Rosa](https://www.nb.no/ansatte/javier-de-la-rosa/))
+
+In 2025, the National Library of Norway was tasked with developing language
+models for Norwegian and Sámi to serve the needs of Norwegian society.
+In early 2026, we released the first fine-tuned models in the Borealis family,
+followed by a preview of its successor that summer.
+Borealis 2, which is set for official release soon, incorporates continued
+pre-training and multiple stages of post-training, targeting a range of
+capabilities and objectives, from tool use to model alignment.
+
+This presentation will introduce the initiative, how it was organized, and the
+key lessons learned throughout the development process.
+We then explore the technical decisions behind Borealis, from base model
+selection and data curation to the design of our training pipelines.
+Particular emphasis is placed on the criteria that guide our choice of base
+models, the continuous pre-training methods and the post-training techniques
+used to improve performance in Norwegian and Sámi without compromising the
+existing capabilities of the base model.
+We conclude with a discussion of our evaluation methodology and how we use our
+in-house evaluation suite, NB-GPT-BENCH, to assess the readiness of our models
+for emerging agentic applications. 
+
 ### <a id="2612">Tuesday, December 15, 2026: 11:00–12:00</a>
 
-[**OpenEuroLLM: Fully Open European Language Models**](https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09)  
-[**– With Some but Limited Capabilities for Norwegian and Sámi**](https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09)
+**OpenEuroLLM: Fully Open European Language Models**  
+**– With Some but Limited Capabilities for Norwegian and Sámi**
 
 ([Andrey Kutuzov](https://www.mn.uio.no/ifi/english/people/aca/andreku/index.html),
 [Stephan Oepen](https://www.mn.uio.no/ifi/english/people/aca/oe/index.html),
 [David Samuel](https://www.mn.uio.no/ifi/english/people/aca/davisamu/index.html))
 
-
-[Zoom:&nbsp;https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09](https://uio.zoom.us/j/68678604518?pwd=ZEw3Z2h3R1BpYXIvbnU2eE9zd2FVUT09)
+<div align="center" style="margin-top: 25px; margin-bottom: 15px;">
+  <span>
+    <a href="statusmelding.pdf" target="_blank"><img src="/images/pdf.svg" width="50"/></a>
+    &nbsp;&nbsp;<a href="https://klynga.github.io/seminar/26/1215/slides.pdf" target="_blank">Presentation</a>
+  </span>
+</div>
 
 The Digital Europe flagship project [OpenEuroLLM](https://www.openeurollm.eu/)
 develops a family of fully open large language models (LLMs).
