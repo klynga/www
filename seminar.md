@@ -102,7 +102,7 @@ for emerging agentic applications.
 
 <div align="center" style="margin-top: 25px; margin-bottom: 15px;">
   <span>
-    <a href="statusmelding.pdf" target="_blank"><img src="/images/pdf.svg" width="50"/></a>
+    <a href="https://klynga.github.io/seminar/26/1215/slides.pdf" target="_blank"><img src="/images/pdf.svg" width="50"/></a>
     &nbsp;&nbsp;<a href="https://klynga.github.io/seminar/26/1215/slides.pdf" target="_blank">Presentation</a>
   </span>
 </div>
