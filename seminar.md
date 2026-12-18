@@ -87,6 +87,7 @@ Particular emphasis is placed on the criteria that guide our choice of base
 models, the continuous pre-training methods and the post-training techniques
 used to improve performance in Norwegian and Sámi without compromising the
 existing capabilities of the base model.
+
 We conclude with a discussion of our evaluation methodology and how we use our
 in-house evaluation suite, NB-GPT-BENCH, to assess the readiness of our models
 for emerging agentic applications. 
